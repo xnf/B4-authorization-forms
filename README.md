@@ -1,18 +1,23 @@
-# Bootstrap 4 Authorization Forms
+# Bootstrap 5 Authorization Forms
 
-Vertically centered authorization forms created in Bootstrap 4 - login, reset password, sign up and two factor auth.
+Vertically centred authorization-form examples built with **Bootstrap 5.3**. The repository includes login, sign-up, password-reset, and two-factor-authentication layouts.
 
-+ `login.html` - Login form | [Demo](http://edgarszagorskis.github.io/B4-authorization-forms/login.html)
-+ `signup.html` - Sign Up form | [Demo](http://edgarszagorskis.github.io/B4-authorization-forms/signup.html)
-+ `reset.html` - Reset password form | [Demo](http://edgarszagorskis.github.io/B4-authorization-forms/reset.html)
-+ `2fa.html` - Two Factor Authentication form | [Demo](http://edgarszagorskis.github.io/B4-authorization-forms/2fa.html)
+| File | Purpose |
+| --- | --- |
+| `login.html` | Login form with error-state examples. |
+| `signup.html` | Sign-up form with valid and invalid field examples. |
+| `reset.html` | Password-reset form with error-state feedback. |
+| `2fa.html` | Two-factor-authentication form with verification and resend actions. |
 
-Basically - just link your input variables, toggle validation class for form group and fix links.  
+The pages use one small custom stylesheet for vertical alignment. The layouts otherwise rely on Bootstrap utilities and components, so they can be copied into an existing project and connected to its own form handling.
 
-There is only one custom css style which is used for vertical alignment. Otherwise form can be copypasted and used in whatever layout. 
+## Bootstrap 5 migration notes
 
-These examples are build using Bootstrap v4 alpha 6 and for sugar coating added some Font Awesome icons. 
+The forms now load Bootstrap 5.3 from its official CDN. Bootstrap 4 alpha-era classes were replaced with their Bootstrap 5 equivalents: `card-block` is now `card-body`, `form-group` spacing is expressed with `mb-3`, `text-right` is now `text-end` or `text-sm-end`, and `btn-block` is replaced by `w-100`. Validation examples use Bootstrap 5's `is-valid`, `is-invalid`, `valid-feedback`, and `invalid-feedback` classes.
 
-+ [Bootstrap v4 documentation](https://v4-alpha.getbootstrap.com/getting-started/introduction/)
-+ [Font Awesome icons](https://fontawesome.io/icons/)
+External links opened in new tabs include `rel="noopener noreferrer"`, and form feedback is associated with inputs through `aria-describedby` where relevant.
 
+## Resources
+
+- [Bootstrap 5 documentation](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+- [Font Awesome 4 icons](https://fontawesome.com/v4/icons/)
